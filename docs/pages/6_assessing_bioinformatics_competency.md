@@ -77,7 +77,7 @@ simple way to start, and we provide a template and a worked example below. A dat
 teams, and can link signed-off levels directly to the procedures each person is
 authorised to perform (see {doc}`7_mapping_competencies_to_sops`). The figures on
 this page show an example competency database, used by the bioinformatics team in
-the Pathogen Exemplar case study laboratory.
+the Exemplar sequencing laboratory.
 
 ::::{grid} 1 2 2 2
 :gutter: 2
@@ -116,7 +116,7 @@ final level, and signs it off with the date of approval (Figure 2).
 :width: 100%
 :alt: Illustrative screen of a competency database review. A submission for sub-area 7.1 Pipeline orchestration, self-assessed at Proficient, lists four evidence items with evidence statements. The reviewer has set their level to Expert, higher than the self-assessment, with a comment explaining why.
 
-*Figure 2:* Reviewing a submission in an example competency database, from the Pathogen Exemplar case study laboratory. The reviewer reads each evidence item against the framework's level descriptions and sets their own level, which here is higher than the self-assessment. Illustrative screen.
+*Figure 2:* Reviewing a submission in an example competency database, from the Exemplar sequencing laboratory. The reviewer reads each evidence item against the framework's level descriptions and sets their own level, which here is higher than the self-assessment. Illustrative screen.
 :::
 
 :::{admonition} In Exemplar sequencing

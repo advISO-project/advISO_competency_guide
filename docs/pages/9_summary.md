@@ -26,7 +26,7 @@ This guide sets out a practical way to define, assess and maintain bioinformatic
     <li>decide how long levels stay valid, and which sub-areas change fast enough to need a shorter period;</li>
     <li>map each bioinformatics SOP to the minimum levels it needs, and mark the routine tasks to be assessed by DOP;</li>
     <li>set up records, starting with the spreadsheet template if you have no database;</li>
-    <li>write the process into a competency SOP, such as the case study's BIO-SOP-009;</li>
+    <li>write the process into a competency SOP, such as BIO-SOP-009 in the worked example;</li>
     <li>review the team's skill mix regularly, and use it to plan training.</li>
   </ul>
 </div>
@@ -37,8 +37,8 @@ This guide sets out a practical way to define, assess and maintain bioinformatic
 ```{raw} html
 <div class="g-grid">
   <a class="g-card sm-res" href="../_static/downloads/advISO_competency_record_template.xlsx"><b>Competency record template</b><span>Blank Excel workbook for one member of staff's evidence, profile, mappings and authorisations.</span></a>
-  <a class="g-card sm-res" href="../_static/downloads/advISO_competency_record_example.xlsx"><b>Worked example</b><span>The same workbook filled in for AB, from the Pathogen Exemplar case study.</span></a>
-  <a class="g-card sm-res" href="https://adviso-sop-guide.readthedocs.io/en/latest/_static/downloads/BIO-SOP-009.pdf" target="_blank" rel="noopener"><b>BIO-SOP-009</b><span>The case study laboratory's staff training and competency SOP, from the advISO SOP Writing Guide.</span></a>
+  <a class="g-card sm-res" href="../_static/downloads/advISO_competency_record_example.xlsx"><b>Worked example</b><span>The same workbook filled in for AB, from the Pathogen Exemplar worked example.</span></a>
+  <a class="g-card sm-res" href="https://adviso-sop-guide.readthedocs.io/en/latest/_static/downloads/BIO-SOP-009.pdf" target="_blank" rel="noopener"><b>BIO-SOP-009</b><span>The Exemplar sequencing laboratory's staff training and competency SOP, from the advISO SOP Writing Guide.</span></a>
   <a class="g-card sm-res" href="https://adviso-glossary.readthedocs.io/" target="_blank" rel="noopener"><b>advISO Glossary of Terms</b><span>Definitions of competence, authorisation, DOP and other ISO terms, with their bioinformatics meaning.</span></a>
 </div>
 <style>

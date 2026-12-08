@@ -149,14 +149,14 @@ Pipeline releases also trigger a short update, depending on the size of the chan
 
 ## How it fits together
 
-Figure 1 shows how the parts of this guide combine in the case study laboratory. The signed-off levels in a person's competency profile are compared with the mapping for each SOP they perform, and they are authorised at the highest level of responsibility for which every minimum level is met. Any gap becomes a development plan.
+Figure 1 shows how the parts of this guide combine in the Exemplar sequencing laboratory. The signed-off levels in a person's competency profile are compared with the mapping for each SOP they perform, and they are authorised at the highest level of responsibility for which every minimum level is met. Any gap becomes a development plan.
 
 ```{figure} ../_static/images/competency_authorisation_process.svg
 :align: center
 :width: 100%
-:alt: Flowchart of assessment and authorisation in the case study laboratory. The member of staff self-assesses and gathers evidence; a reviewer reviews the portfolio and, if the level is right and the evidence enough, signs off the level. The Lead Bioinformatician compares the profile with the SOP competency mapping, authorises the highest level of responsibility met and agrees a development plan for any gaps. Direct observation of routine tasks also feeds authorisation. Levels are reassessed before they expire.
+:alt: Flowchart of assessment and authorisation in the Exemplar sequencing laboratory. The member of staff self-assesses and gathers evidence; a reviewer reviews the portfolio and, if the level is right and the evidence enough, signs off the level. The Lead Bioinformatician compares the profile with the SOP competency mapping, authorises the highest level of responsibility met and agrees a development plan for any gaps. Direct observation of routine tasks also feeds authorisation. Levels are reassessed before they expire.
 
-*Figure 1:* How a member of staff is assessed and authorised in the Pathogen Exemplar case study laboratory, following BIO-SOP-009. Colours show who carries out each step.
+*Figure 1:* How a member of staff is assessed and authorised in the Exemplar sequencing laboratory, following BIO-SOP-009. Colours show who carries out each step.
 ```
 
 ---

@@ -43,7 +43,7 @@ Each sub-area is described at four levels, a simplified form of the {ref}`Dreyfu
   <div class="fw-k"><span class="level-proficient">Proficient</span><span>Works independently and handles complex and new situations effectively.</span></div>
   <div class="fw-k"><span class="level-expert">Expert</span><span>Leads and innovates, guides others and contributes to the discipline.</span></div>
 </div>
-<p class="fw-fastnote"><span class="fw-fast">Fast-changing</span> marks sub-areas where tools and practice change quickly. In the Pathogen Exemplar case study these are reassessed every year rather than every two.</p>
+<p class="fw-fastnote"><span class="fw-fast">Fast-changing</span> marks sub-areas where tools and practice change quickly. In the Pathogen Exemplar worked example these are reassessed every year rather than every two.</p>
 ```
 
 ---

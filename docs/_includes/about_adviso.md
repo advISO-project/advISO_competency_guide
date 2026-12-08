@@ -1,6 +1,6 @@
 ## Other guides in this series
 
-This guide is part of the advISO Guide Series. Each guide covers a different part of accrediting bioinformatics services, and they share a glossary of terms and a case study, Pathogen Exemplar.
+This guide is part of the advISO Guide Series. Each guide covers a different part of accrediting bioinformatics services, and they share a glossary of terms and a worked example, Pathogen Exemplar.
 
 ```{raw} html
 <div class="asp">

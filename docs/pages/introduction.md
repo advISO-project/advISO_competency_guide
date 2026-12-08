@@ -6,7 +6,7 @@
 
 - ISO 15189 and ISO/IEC 17025 require every member of staff to be trained, assessed and authorised for the work they do, and bioinformatics is no exception.
 - The usual assessment tool, watching someone carry out a procedure, suits wet laboratory tasks but shows little about bioinformatics competence.
-- This guide sets out an alternative: a skills framework, portfolio assessment, and a mapping from each SOP to the competencies it needs. The Pathogen Exemplar case study shows how one laboratory puts it into practice.
+- This guide sets out an alternative: a skills framework, portfolio assessment, and a mapping from each SOP to the competencies it needs. The Pathogen Exemplar worked example shows how one laboratory puts it into practice.
 ```
 
 ## Why bioinformatics competency is different
@@ -35,13 +35,27 @@ DOPs still have a place, for simple routine tasks that can be watched, and the g
 ---
 
 (case-study)=
-## The Pathogen Exemplar case study
+## The Pathogen Exemplar worked example
 
 ```{raw} html
-<div class="cs-intro">
-  <img src="../_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO case study" class="cs-logo">
-  <p>A few years ago, a pathogen known as Pathogen Exemplar began causing outbreaks of serious infection across the region. Strains resistant to the first-line treatment soon began to spread, and existing resistance testing took weeks. The regional laboratory set up <b>Exemplar sequencing</b>, a whole-genome sequencing service that predicts resistance within days and assigns each sample to a lineage.</p>
-  <p class="cs-note">Pathogen Exemplar and the Exemplar sequencing service are not real. They are the case study used across the advISO Guide Series, and the examples in this guide are drawn from it.</p>
+<div class="wx">
+  <div class="wx-h"><span class="wx-tag">Worked example</span><span>Used throughout this guide</span></div>
+  <div class="wx-top">
+    <img src="../_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO worked example" class="wx-logo">
+    <p class="wx-lead">A fictional pathogen, and the whole-genome sequencing service a regional laboratory sets up to track its drug-resistant strains.</p>
+  </div>
+  <div class="wx-story">
+    <p>A few years ago, a pathogen known as Pathogen Exemplar began causing outbreaks of serious infection across the region. Strains resistant to the first-line treatment soon began to spread, and existing resistance testing took weeks. The regional laboratory set up <b>Exemplar sequencing</b>, a whole-genome sequencing service that predicts resistance within days and assigns each sample to a lineage.</p>
+  </div>
+  <dl class="wx-facts">
+    <div><dt>The test</dt><dd>Whole-genome sequencing for resistance prediction and lineage assignment</dd></div>
+    <div><dt>Platform</dt><dd>Illumina MiSeq i100</dd></div>
+    <div><dt>Laboratory</dt><dd>Clinical pathogen genomics, accredited to ISO 15189</dd></div>
+    <div><dt>Teams</dt><dd>Sample reception, wet laboratory, bioinformatics, clinical scientists</dd></div>
+    <div><dt>Sample journey</dt><dd>Ten steps, from request to report</dd></div>
+    <div><dt>In this guide</dt><dd>The bioinformatics team, its competency SOP, <span style="white-space:nowrap">BIO-SOP-009</span>, and AB's portfolio</dd></div>
+  </dl>
+  <p class="wx-note"><span class="wx-fic">Fictional</span>Pathogen Exemplar and the Exemplar sequencing service are not real. They are the worked example used across the advISO Guide Series, and the examples in this guide are drawn from it.</p>
 </div>
 ```
 
@@ -85,7 +99,7 @@ Boxes marked *In Exemplar sequencing* throughout this guide show how each step w
 <a class="in-dl" href="https://adviso-sop-guide.readthedocs.io/en/latest/_static/downloads/BIO-SOP-009.pdf" target="_blank" rel="noopener"><span class="in-dl-ic">PDF</span><span><b>BIO-SOP-009 Bioinformatics staff training and competency</b><small>Fictional worked example from the advISO SOP Writing Guide</small></span></a>
 ```
 
-The other Exemplar sequencing SOPs, and the service's sample journey, are described in the [SOP Writing Guide's case study](https://adviso-sop-guide.readthedocs.io/en/latest/pages/sop_guide/case_studies.html). Terms such as *competence*, *authorisation* and *Direct Observation of Practice* are defined in the [advISO Glossary of Terms](https://adviso-glossary.readthedocs.io/).
+The other Exemplar sequencing SOPs, and the service's sample journey, are described in the [SOP Writing Guide's worked example](https://adviso-sop-guide.readthedocs.io/en/latest/pages/sop_guide/case_studies.html). Terms such as *competence*, *authorisation* and *Direct Observation of Practice* are defined in the [advISO Glossary of Terms](https://adviso-glossary.readthedocs.io/).
 
 ```{raw} html
 <style>
@@ -94,10 +108,6 @@ The other Exemplar sequencing SOPs, and the service's sample journey, are descri
 a.in-step:hover { border-color:#C9B7B5; }
 .in-step b { display:block; color:#14171C; margin-bottom:2px; }
 .in-step span { color:#404040; font-size:95%; }
-.cs-intro { background:#F5F3F2; border-radius:12px; padding:20px 24px; margin:8px 0 20px; }
-.rst-content .cs-intro img.cs-logo, .cs-logo { display:block; width:360px; max-width:85%; height:auto; margin:0 0 14px; }
-.cs-intro p { margin:0 0 10px !important; }
-.cs-note { color:#555D6A; font-style:italic; font-size:95%; margin:0 !important; }
 .cs-teams { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0 16px; }
 .cs-team { border:1px solid #E1E4E8; border-radius:8px; padding:10px 14px; background:#fff; }
 .cs-team b { display:block; color:#14171C; margin-bottom:2px; }

@@ -64,7 +64,7 @@ The routine procedures could be assessed by observation. Most of the rest could 
 <div class="in-ab"><span class="in-ab-av">AB</span><div><b>Follow AB through this guide</b><span>AB joined the team as a bioinformatician in November 2024. Their direct observations, portfolio review, competency record, authorisations and development plan appear on the pages that follow, and in the worked example spreadsheet.</span></div></div>
 <style>
 .in-ab { display:flex; gap:14px; align-items:center; border:1px solid #E3DCDB; background:#fff; border-radius:10px; padding:12px 16px; margin:8px 0 16px; }
-.in-ab-av { flex:0 0 46px; height:46px; border-radius:50%; background:#9A4541; color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
+.in-ab .in-ab-av { flex:0 0 46px; height:46px; border-radius:50%; background:#F3EDEC; color:#7A3532 !important; border:1px solid #E3D4D2; font-size:16px !important; font-weight:700; display:flex; align-items:center; justify-content:center; }
 .in-ab b { display:block; color:#14171C; }
 .in-ab span { color:#404040; font-size:95%; }
 </style>

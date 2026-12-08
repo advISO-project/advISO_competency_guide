@@ -1,5 +1,13 @@
 # A bioinformatics skills framework for pathogen genomics
 
+```{raw} html
+<div class="adv-stats">
+  <div><b>8</b><span>competency areas, covering the breadth of bioinformatics work</span></div>
+  <div><b>25</b><span>sub-areas, each a specific skill</span></div>
+  <div><b>4</b><span>levels per sub-area, from Beginner to Expert</span></div>
+</div>
+```
+
 This competency framework has been developed to support bioinformatics practice in pathogen genomics, and is adapted from the framework used by the advISO project partner Public Health Wales, which itself was based upon the framework developed by the [Centers for Disease Control and Prevention (CDC)](https://www.cdc.gov/mmwr/preview/mmwrhtml/su6401a1.htm). It provides a structured description of the skills and responsibilities required across the breadth of work undertaken by bioinformaticians working with pathogen-genomics data.
 
 The framework is designed to describe responsibilities rather than roles. Bioinformatics teams vary widely in structure, and individuals often contribute across multiple areas depending on service needs, expertise, and organisational context. By focusing on responsibilities, the framework remains applicable to all members of a bioinformatics team, regardless of job title, seniority, or local team configuration.

@@ -63,7 +63,7 @@ a.g-next:hover { border-color:#9A4541; }
 .rst-content .section > h2:first-child { margin-top:0; }
 
 /* Numbered circles: soft tint, not solid colour */
-.lp-num, .cf-n, .fw-num, .sm-n, .g-n, .g-card .g-n, .g-req-h .g-n {
+.cf-n, .fw-num, .sm-n, .g-n, .g-card .g-n, .g-req-h .g-n {
   background:#F3EDEC !important; color:#7A3532 !important; font-weight:600 !important;
   flex-basis:28px !important; width:28px !important; height:28px !important; font-size:13px !important; }
 
@@ -74,7 +74,6 @@ a.g-next:hover { border-color:#9A4541; }
 .g-grid, .cf-ben, .pf-types, .cs-teams, .in-steps, .fw-grid { gap:14px !important; margin:16px 0 24px !important; }
 
 /* Hero and notes: lighter backgrounds, thin accent line */
-.lp-hero { background:#FAF8F7 !important; border-left:3px solid #C9A29F !important; }
 .pf-note { background:#FAF8F7 !important; border-left:3px solid #C9A29F !important; }
 .cs-intro { background:#FAF8F7 !important; }
 a.in-dl { background:#fff !important; }
@@ -109,3 +108,6 @@ a.in-dl { background:#fff !important; }
 .rst-content .admonition.attention { background:#F7F8FA; border:1px solid #E6E8EB; border-radius:10px; padding:12px 18px 4px; box-shadow:none; margin:4px 0 24px; }
 .rst-content .admonition.attention > .admonition-title { background:transparent; color:#555D6A; padding:0; margin:0 0 4px; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; }
 .rst-content .admonition.attention > .admonition-title::before { display:none; }
+
+/* Numbered circles on the ISO requirements cards (page 2) */
+.g-req-h .g-n { display:inline-flex; flex:0 0 28px; border-radius:50%; align-items:center; justify-content:center; line-height:1; }

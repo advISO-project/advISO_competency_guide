@@ -2,6 +2,7 @@
 :hidden:
 :maxdepth: 2
 
+pages/introduction
 pages/2_iso_competency_requirements
 pages/3_direct_observations_of_practice
 pages/4_intro_to_competency_frameworks

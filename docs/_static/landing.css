@@ -1,2 +1,3 @@
+:root { --g-bright: #F4877F; --g-deep: #9A4541; }
 .gh-rel::before { content: "Release 0.2"; }
 .gh-dev { display: inline-block; }

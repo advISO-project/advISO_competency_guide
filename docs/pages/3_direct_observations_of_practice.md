@@ -40,7 +40,7 @@ Bioinformatics work rarely shares these characteristics. Pipeline development an
 
 In the tasks on the left, a DOP gives meaningful evidence of competency that is proportionate to the task and straightforward to document.
 
-:::{admonition} In Exemplar sequencing
+:::{admonition} Pathogen Exemplar
 :class: exemplar
 
 Checking the pipeline status, step 1 of EX-BIO-SOP-002, is marked as a DOP task in BIO-SOP-009. An observer authorised at Full SOP (independent) watches the member of staff do it on two occasions, on production or training data, and records each observation. Once both are satisfactory, the member of staff is authorised for that task, even if their full competency profile is not yet signed off.

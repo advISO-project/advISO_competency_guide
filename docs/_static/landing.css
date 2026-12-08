@@ -1,0 +1,2 @@
+.gh-rel::before { content: "Release 0.2"; }
+.gh-dev { display: inline-block; }

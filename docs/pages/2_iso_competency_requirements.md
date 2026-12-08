@@ -42,7 +42,7 @@ Although the standards differ in scope, they share three core competency require
 </div>
 ```
 
-:::{admonition} In Exemplar sequencing
+:::{admonition} Pathogen Exemplar
 :class: exemplar
 
 The laboratory's competency SOP, BIO-SOP-009, meets the three requirements like this:

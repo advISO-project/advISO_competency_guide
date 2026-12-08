@@ -5,7 +5,7 @@
 .level-proficient { background-color:#F0EAF7; color:#6A3FA0; }
 .level-expert { background-color:#E3EEF7; color:#1D5F8A; }
 
-/* "In Exemplar sequencing" boxes: how the Pathogen Exemplar worked example applies each step */
+/* "Pathogen Exemplar" boxes: how the Pathogen Exemplar worked example applies each step */
 .rst-content .admonition.exemplar { background:#fff; border:1px solid #EAD9D7; border-radius:10px; padding:0 0 14px; box-shadow:none; margin:28px 0; overflow:hidden; }
 .rst-content .admonition.exemplar > .admonition-title { display:flex; align-items:center; gap:10px; background:#FFF1EF; color:#7A3532; padding:9px 18px; margin:0 0 12px; border-bottom:1px solid #F1E1DF; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.07em; }
 .rst-content .admonition.exemplar > .admonition-title::before { content:"WORKED EXAMPLE"; display:inline-block; font-family:inherit; font-size:10.5px; letter-spacing:.08em; font-weight:700; color:#fff; background:#9A4541; border-radius:10px; padding:2px 8px; margin:0; }

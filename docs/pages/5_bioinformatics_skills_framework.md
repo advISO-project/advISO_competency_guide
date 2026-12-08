@@ -7,7 +7,7 @@ The framework is designed to describe responsibilities rather than roles. Bioinf
 Although the framework presented here is tailored to pathogen genomics, it has been intentionally designed to be easily adapted to other areas of clinical bioinformatics. By replacing the domain-specific competencies in {ref}`Competency Area 5 <CompArea5>`, the same structure can be applied to fields such as rare-disease genomics, cancer genetics, or other diagnostic and research applications.
 
 
-:::{admonition} In Exemplar sequencing
+:::{admonition} Pathogen Exemplar
 :class: exemplar
 
 The Exemplar sequencing bioinformatics team uses the framework as set out on this page, with Competency Area 5 unchanged because the service is pathogen genomics. Two sub-areas, **6.4 System monitoring** and **7.1 Pipeline orchestration**, are marked as fast-changing in BIO-SOP-009, so levels in them are reassessed every year rather than every two years.

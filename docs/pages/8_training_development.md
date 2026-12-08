@@ -29,7 +29,7 @@ The exact process will vary between organisations, but these activities should a
 </div>
 ```
 
-:::{admonition} In Exemplar sequencing
+:::{admonition} Pathogen Exemplar
 :class: exemplar
 
 Every six months, the Lead Bioinformatician reviews the team's competency profiles and authorisations together, as set out in BIO-SOP-009:

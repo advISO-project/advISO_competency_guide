@@ -119,7 +119,7 @@ final level, and signs it off with the date of approval (Figure 2).
 *Figure 2:* Reviewing a submission in an example competency database, from the Exemplar sequencing laboratory. The reviewer reads each evidence item against the framework's level descriptions and sets their own level, which here is higher than the self-assessment. Illustrative screen.
 :::
 
-:::{admonition} In Exemplar sequencing
+:::{admonition} Pathogen Exemplar
 :class: exemplar
 
 In BIO-SOP-009, the reviewer must be at least Proficient in the sub-area they review, and the database does not let reviewers sign off their own record. The reviewer judges the evidence, not the self-assessment, and can set a higher or lower level than the one claimed.
@@ -178,7 +178,7 @@ ISO 15189 and ISO/IEC 17025 require competency to be reassessed periodically, so
 
 Reassessment follows the same cycle as the first assessment (Figure 1): new evidence is added and reviewed before the level expires.
 
-:::{admonition} In Exemplar sequencing
+:::{admonition} Pathogen Exemplar
 :class: exemplar
 
 BIO-SOP-009 sets the validity period at two years, or one year for the fast-changing sub-areas 6.4 System monitoring and 7.1 Pipeline orchestration. The competency database flags a level two months before it expires. If a level does expire, the member of staff works at Full SOP (supervised) for every SOP that depends on it until it is signed off again. Anyone who has not performed an SOP for 12 months also works supervised until they have completed one supervised run.

@@ -93,7 +93,7 @@ The laboratory's SOP for bioinformatics staff training and competency, **BIO-SOP
 - staff are **authorised** for an SOP when their profile meets its mapping, and routine tasks, such as checking the pipeline status, are signed off by direct observation;
 - signed-off levels are **reassessed** before they expire, and the team's **skill mix** is reviewed every six months.
 
-Boxes marked *In Exemplar sequencing* throughout this guide show how each step works in practice. The full SOP is one of the worked examples in the advISO SOP Writing Guide.
+Boxes marked *Pathogen Exemplar* throughout this guide show how each step works in practice. The full SOP is one of the worked examples in the advISO SOP Writing Guide.
 
 ```{raw} html
 <a class="in-dl" href="https://adviso-sop-guide.readthedocs.io/en/latest/_static/downloads/BIO-SOP-009.pdf" target="_blank" rel="noopener"><span class="in-dl-ic">PDF</span><span><b>BIO-SOP-009 Bioinformatics staff training and competency</b><small>Fictional worked example from the advISO SOP Writing Guide</small></span></a>

@@ -66,7 +66,7 @@ Competency levels can then be mapped to these different levels of responsibility
   - <span class="level-competent">Competent</span>
 ```
 
-::::{admonition} In Exemplar sequencing
+::::{admonition} Pathogen Exemplar
 :class: exemplar
 
 BIO-SOP-009 maps each bioinformatics SOP in this way. This is the mapping for **EX-BIO-SOP-002**, the SOP for Exemplar sequencing bioinformatics analysis, results QC and release:

@@ -6,8 +6,9 @@
 .level-expert { background-color:#E3EEF7; color:#1D5F8A; }
 
 /* "In Exemplar sequencing" boxes: how the Pathogen Exemplar case study applies each step */
-.rst-content .admonition.exemplar { background:#F5F3F2; border-left:5px solid #9A4541; border-radius:8px; padding:12px 16px 4px; box-shadow:none; }
-.rst-content .admonition.exemplar > .admonition-title { background:transparent; color:#7A3532; padding:0 0 4px; margin:0 0 6px; font-size:13px; text-transform:uppercase; letter-spacing:.05em; }
+.rst-content .admonition.exemplar { background:#FAF8F7; border:0; border-left:3px solid #C9A29F; border-radius:0 8px 8px 0; padding:14px 18px 6px; box-shadow:none; margin:24px 0; }
+.rst-content .admonition.exemplar > .admonition-title { background:transparent; color:#7A3532; padding:0 0 4px; margin:0 0 6px; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; }
+.rst-content .admonition.exemplar > .admonition-title::before { display:none; }
 .rst-content .admonition.exemplar p, .rst-content .admonition.exemplar li { font-size:95%; }
 .rst-content .admonition.exemplar table.docutils { background:#fff; }
 
@@ -20,7 +21,7 @@
 /* Shared page components */
 .g-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0 18px; }
 .g-grid.g-3 { grid-template-columns:1fr 1fr 1fr; }
-.g-card { border:1px solid #E1E4E8; border-left:4px solid var(--c, #9A4541); border-radius:8px; padding:10px 14px; background:#fff; }
+.g-card { border:1px solid #E1E4E8; border-radius:8px; padding:10px 14px; background:#fff; }
 .g-card b { display:block; color:#14171C; margin-bottom:3px; }
 .g-card span { display:block; color:#404040; font-size:95%; line-height:1.5; }
 .g-card .g-n { display:inline-flex; width:24px; height:24px; border-radius:50%; background:var(--c, #9A4541); color:#fff; font-weight:700; font-size:13px; align-items:center; justify-content:center; margin-right:6px; }
@@ -51,3 +52,60 @@
 a.g-next:hover { border-color:#9A4541; }
 .g-next small { display:block; font-weight:400; color:#555D6A; }
 @media (max-width:720px) { .g-grid, .g-grid.g-3, .g-compare, .g-req-b { grid-template-columns:1fr; } .g-ladder { flex-direction:column; } .g-req-b > div + div { border-left:0; border-top:1px solid #EEF0F3; } }
+
+/* ---- Calmer reading: fewer colours, borders and boxes ---- */
+/* Body text: a little more air between lines and sections */
+.rst-content p, .rst-content li { line-height:1.7; }
+.rst-content p { margin-bottom:16px; }
+.rst-content h2 { margin-top:44px; margin-bottom:14px; }
+.rst-content h3 { margin-top:28px; }
+.rst-content hr { border:0; border-top:1px solid transparent; margin:12px 0; }
+.rst-content .section > h2:first-child { margin-top:0; }
+
+/* Numbered circles: soft tint, not solid colour */
+.lp-num, .cf-n, .fw-num, .sm-n, .g-n, .g-card .g-n, .g-req-h .g-n {
+  background:#F3EDEC !important; color:#7A3532 !important; font-weight:600 !important;
+  flex-basis:28px !important; width:28px !important; height:28px !important; font-size:13px !important; }
+
+/* Cards: one plain style everywhere, no coloured bars, no shadows */
+.g-card, .cf-b, .pf-type, .cs-team, .in-step, .fw-card, .cf-c, .sm-card, .fw-k, .fw-sa, .g-req, .g-col {
+  border-color:#E8E9EC !important; box-shadow:none !important; }
+.cs-team b, .pf-type b { color:#14171C !important; }
+.g-grid, .cf-ben, .pf-types, .cs-teams, .in-steps, .fw-grid { gap:14px !important; margin:16px 0 24px !important; }
+
+/* Hero and notes: lighter backgrounds, thin accent line */
+.lp-hero { background:#FAF8F7 !important; border-left:3px solid #C9A29F !important; }
+.pf-note { background:#FAF8F7 !important; border-left:3px solid #C9A29F !important; }
+.cs-intro { background:#FAF8F7 !important; }
+a.in-dl { background:#fff !important; }
+.in-dl-ic { background:#9A4541 !important; }
+
+/* Green "checklist" boxes: neutral */
+.g-check, .pf-good { background:#fff !important; border-color:#E6E1E0 !important; }
+.g-check p, .pf-good-h { color:#14171C !important; }
+
+/* Do/don't columns: softer headers */
+.g-col.g-yes .g-col-h { background:#F4F8F5 !important; }
+.g-col.g-no .g-col-h { background:#FBF4F4 !important; }
+
+/* Ladder: one tint */
+.g-rung, .g-rung:nth-child(n) { background:#FAF8F7 !important; border-top:2px solid #C9A29F !important; }
+
+/* Skills framework: quieter rows */
+.rst-content p.fw-sub, p.fw-sub { border-left:2px solid #E3D4D2 !important; color:#555D6A !important; font-size:100% !important; }
+.fw-sah { background:#fff !important; }
+.fw-row { border-top-color:#F4F4F6 !important; }
+.fw-row > span:first-child { background:transparent !important; padding-left:0 !important; text-align:left !important; font-weight:600 !important; }
+.fw-fast { background:#fff !important; color:#6B7280 !important; border-color:#D9DCE1 !important; }
+.fw-pill { border-color:#ECEDF0 !important; color:#555D6A !important; }
+
+/* Download buttons in the guide colour rather than theme blue */
+.sd-btn-primary { background-color:#9A4541 !important; border-color:#9A4541 !important; color:#fff !important; }
+.sd-btn-primary:hover { background-color:#7A3532 !important; border-color:#7A3532 !important; }
+.sd-btn-outline-primary { color:#7A3532 !important; border-color:#C9A29F !important; background:#fff !important; }
+.sd-btn-outline-primary:hover { background:#FAF8F7 !important; }
+
+/* "Under development" notice: quiet, not alarm orange */
+.rst-content .admonition.attention { background:#F7F8FA; border:1px solid #E6E8EB; border-radius:10px; padding:12px 18px 4px; box-shadow:none; margin:4px 0 24px; }
+.rst-content .admonition.attention > .admonition-title { background:transparent; color:#555D6A; padding:0; margin:0 0 4px; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; }
+.rst-content .admonition.attention > .admonition-title::before { display:none; }

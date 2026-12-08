@@ -18,10 +18,10 @@ For bioinformatics teams working under ISO 15189 or ISO/IEC 17025, competency fr
 
 ```{raw} html
 <div class="cf-ben">
-  <div class="cf-b" style="--c:#1D6492"><b>A common structure</b><span>One way of describing skills across staff with very different backgrounds, from biology to computer science.</span></div>
-  <div class="cf-b" style="--c:#9A4541"><b>A realistic way to capture hidden skills</b><span>Competencies such as troubleshooting and analytical judgement, which cannot be observed directly.</span></div>
-  <div class="cf-b" style="--c:#2E8A5B"><b>Clear progression</b><span>Pathways for staff development, from Beginner to Expert, in each area of practice.</span></div>
-  <div class="cf-b" style="--c:#C25A16"><b>Evidence for accreditation</b><span>A practical, documented way of showing that staff meet the competency requirements of the standards.</span></div>
+  <div class="cf-b"><b>A common structure</b><span>One way of describing skills across staff with very different backgrounds, from biology to computer science.</span></div>
+  <div class="cf-b"><b>A realistic way to capture hidden skills</b><span>Competencies such as troubleshooting and analytical judgement, which cannot be observed directly.</span></div>
+  <div class="cf-b"><b>Clear progression</b><span>Pathways for staff development, from Beginner to Expert, in each area of practice.</span></div>
+  <div class="cf-b"><b>Evidence for accreditation</b><span>A practical, documented way of showing that staff meet the competency requirements of the standards.</span></div>
 </div>
 ```
 
@@ -69,19 +69,19 @@ This guide sets out the core components needed to put a competency-based approac
 
 ```{raw} html
 <div class="cf-comp">
-  <a class="cf-c" href="5_bioinformatics_skills_framework.html" style="--c:#9A4541"><span class="cf-n">1</span><span><b>Competency framework</b>Eight areas of practice, each divided into sub-areas described at four levels, defining what staff at each level should know and be able to do.</span></a>
-  <a class="cf-c" href="6_assessing_bioinformatics_competency.html" style="--c:#4F6D8F"><span class="cf-n">2</span><span><b>Assessment framework</b>How staff show their level with a portfolio of evidence, and how that evidence is reviewed and recorded.</span></a>
-  <a class="cf-c" href="7_mapping_competencies_to_sops.html" style="--c:#0F7C78"><span class="cf-n">3</span><span><b>SOP competency mapping</b>How broad competencies translate into authorisation to perform specific procedures.</span></a>
-  <a class="cf-c" href="8_training_development.html" style="--c:#B8860B"><span class="cf-n">4</span><span><b>Training and development</b>How competency records support training plans, and an understanding of the team's skill mix.</span></a>
+  <a class="cf-c" href="5_bioinformatics_skills_framework.html"><span class="cf-n">1</span><span><b>Competency framework</b>Eight areas of practice, each divided into sub-areas described at four levels, defining what staff at each level should know and be able to do.</span></a>
+  <a class="cf-c" href="6_assessing_bioinformatics_competency.html"><span class="cf-n">2</span><span><b>Assessment framework</b>How staff show their level with a portfolio of evidence, and how that evidence is reviewed and recorded.</span></a>
+  <a class="cf-c" href="7_mapping_competencies_to_sops.html"><span class="cf-n">3</span><span><b>SOP competency mapping</b>How broad competencies translate into authorisation to perform specific procedures.</span></a>
+  <a class="cf-c" href="8_training_development.html"><span class="cf-n">4</span><span><b>Training and development</b>How competency records support training plans, and an understanding of the team's skill mix.</span></a>
 </div>
 <style>
 .cf-ben { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0 18px; }
-.cf-b { border:1px solid #E1E4E8; border-left:4px solid var(--c); border-radius:8px; padding:10px 14px; background:#fff; }
+.cf-b { border:1px solid #E1E4E8; border-radius:8px; padding:10px 14px; background:#fff; }
 .cf-b b { display:block; color:#14171C; margin-bottom:2px; }
 .cf-b span { color:#404040; font-size:95%; }
 .cf-comp { display:flex; flex-direction:column; gap:8px; margin:12px 0 18px; }
-.rst-content a.cf-c, a.cf-c { display:flex; gap:14px; align-items:flex-start; border:1px solid #E1E4E8; border-radius:10px; padding:12px 14px; background:#fff; color:#404040 !important; text-decoration:none !important; transition:transform .15s, box-shadow .15s; }
-a.cf-c:hover { transform:translateY(-2px); box-shadow:0 6px 14px rgba(0,0,0,.1); }
+.rst-content a.cf-c, a.cf-c { display:flex; gap:14px; align-items:flex-start; border:1px solid #E1E4E8; border-radius:10px; padding:12px 14px; background:#fff; color:#404040 !important; text-decoration:none !important; }
+a.cf-c:hover { border-color:#C9B7B5; }
 .cf-n { flex:0 0 32px; height:32px; border-radius:50%; background:var(--c); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
 .cf-c b { display:block; color:#14171C; }
 @media (max-width:720px) { .cf-ben { grid-template-columns:1fr; } }

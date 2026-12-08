@@ -40,13 +40,13 @@ A broad range of evidence can be used. Choose evidence because it clearly shows 
 
 ```{raw} html
 <div class="pf-types">
-  <div class="pf-type" style="--c:#1D6492"><b>Analysis outputs</b><span>Analysis summaries, reports or interpretation write-ups showing analytical reasoning and the conclusions drawn from data.</span><em>e.g. an investigation into why samples failed results QC</em></div>
-  <div class="pf-type" style="--c:#9A4541"><b>Code and workflows</b><span>Workflow scripts, code, or links to repositories showing pipeline development, software engineering or automation.</span><em>e.g. a merge request adding a new pipeline module</em></div>
-  <div class="pf-type" style="--c:#2E8A5B"><b>Documentation</b><span>SOPs, protocols or technical documentation produced as part of routine quality management or service development.</span><em>e.g. drafting the update to an SOP for a new release</em></div>
-  <div class="pf-type" style="--c:#C25A16"><b>Presentations and training</b><span>Presentations, posters or training materials communicating bioinformatics to scientific or clinical audiences.</span><em>e.g. a workshop teaching the team to write modules</em></div>
-  <div class="pf-type" style="--c:#4F6D8F"><b>Quality activities</b><span>Audit, verification or validation work showing engagement with quality management and regulatory requirements.</span><em>e.g. verifying a new pipeline release</em></div>
-  <div class="pf-type" style="--c:#0F7C78"><b>Reflective statements</b><span>Written reflections on learning from a project, incident or development activity, linked to specific competencies.</span><em>e.g. reflecting on a first code review</em></div>
-  <div class="pf-type" style="--c:#5B6472"><b>Prior learning</b><span>Degree projects, research or previous roles, where they clearly align with the competency being assessed.</span><em>e.g. a master's project in pathogen genomics</em></div>
+  <div class="pf-type"><b>Analysis outputs</b><span>Analysis summaries, reports or interpretation write-ups showing analytical reasoning and the conclusions drawn from data.</span><em>e.g. an investigation into why samples failed results QC</em></div>
+  <div class="pf-type"><b>Code and workflows</b><span>Workflow scripts, code, or links to repositories showing pipeline development, software engineering or automation.</span><em>e.g. a merge request adding a new pipeline module</em></div>
+  <div class="pf-type"><b>Documentation</b><span>SOPs, protocols or technical documentation produced as part of routine quality management or service development.</span><em>e.g. drafting the update to an SOP for a new release</em></div>
+  <div class="pf-type"><b>Presentations and training</b><span>Presentations, posters or training materials communicating bioinformatics to scientific or clinical audiences.</span><em>e.g. a workshop teaching the team to write modules</em></div>
+  <div class="pf-type"><b>Quality activities</b><span>Audit, verification or validation work showing engagement with quality management and regulatory requirements.</span><em>e.g. verifying a new pipeline release</em></div>
+  <div class="pf-type"><b>Reflective statements</b><span>Written reflections on learning from a project, incident or development activity, linked to specific competencies.</span><em>e.g. reflecting on a first code review</em></div>
+  <div class="pf-type"><b>Prior learning</b><span>Degree projects, research or previous roles, where they clearly align with the competency being assessed.</span><em>e.g. a master's project in pathogen genomics</em></div>
 </div>
 <div class="pf-good">
   <p class="pf-good-h">What makes a good piece of evidence</p>
@@ -189,8 +189,8 @@ BIO-SOP-009 sets the validity period at two years, or one year for the fast-chan
 .pf-note { background:#F5F3F2; border-left:5px solid #9A4541; border-radius:8px; padding:12px 16px; margin:12px 0 18px; font-size:95%; color:#404040; }
 .pf-note b { color:#14171C; }
 .pf-types { display:grid; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); gap:10px; margin:12px 0 16px; }
-.pf-type { border:1px solid #E1E4E8; border-top:4px solid var(--c); border-radius:8px; padding:10px 14px; background:#fff; }
-.pf-type b { display:block; color:var(--c); margin-bottom:3px; }
+.pf-type { border:1px solid #E1E4E8; border-radius:8px; padding:10px 14px; background:#fff; }
+.pf-type b { display:block; color:#14171C; margin-bottom:3px; }
 .pf-type span { display:block; color:#404040; font-size:93%; line-height:1.45; }
 .pf-type em { display:block; color:#6B7280; font-size:88%; margin-top:6px; }
 .pf-good { border:1px solid #CFE3D6; background:#F2F8F4; border-radius:8px; padding:12px 16px 4px; margin:4px 0 16px; }

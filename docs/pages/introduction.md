@@ -23,10 +23,10 @@ This guide offers a way of assessing competency that fits how bioinformatics wor
 
 ```{raw} html
 <div class="in-steps">
-  <a class="in-step" href="5_bioinformatics_skills_framework.html" style="--c:#9A4541"><b>1. Describe the skills</b><span>A framework of eight competency areas, each described at four levels from Beginner to Expert.</span></a>
-  <a class="in-step" href="6_assessing_bioinformatics_competency.html" style="--c:#4F6D8F"><b>2. Assess with evidence</b><span>Staff build a portfolio of evidence from their own work, which a senior colleague reviews and signs off.</span></a>
-  <a class="in-step" href="7_mapping_competencies_to_sops.html" style="--c:#0F7C78"><b>3. Authorise for each SOP</b><span>Each SOP is mapped to the minimum levels it needs, so a signed-off profile translates into authorisation for specific procedures.</span></a>
-  <a class="in-step" href="8_training_development.html" style="--c:#B8860B"><b>4. Develop the team</b><span>Competency records show where individuals and the team need training, and whether critical tasks are covered.</span></a>
+  <a class="in-step" href="5_bioinformatics_skills_framework.html"><b>1. Describe the skills</b><span>A framework of eight competency areas, each described at four levels from Beginner to Expert.</span></a>
+  <a class="in-step" href="6_assessing_bioinformatics_competency.html"><b>2. Assess with evidence</b><span>Staff build a portfolio of evidence from their own work, which a senior colleague reviews and signs off.</span></a>
+  <a class="in-step" href="7_mapping_competencies_to_sops.html"><b>3. Authorise for each SOP</b><span>Each SOP is mapped to the minimum levels it needs, so a signed-off profile translates into authorisation for specific procedures.</span></a>
+  <a class="in-step" href="8_training_development.html"><b>4. Develop the team</b><span>Competency records show where individuals and the team need training, and whether critical tasks are covered.</span></a>
 </div>
 ```
 
@@ -51,10 +51,10 @@ A small bioinformatics team runs the analysis for Exemplar sequencing and mainta
 
 ```{raw} html
 <div class="cs-teams">
-  <div class="cs-team" style="--c:#1D6492"><b>Routine analysis</b><span>Receiving sequence data, running the pipeline, checking results QC and releasing runs to the clinical scientists. Restarting failed runs.</span><span class="cs-docs">EX-BIO-SOP-001, EX-BIO-SOP-002, EX-BIO-WI-001</span></div>
-  <div class="cs-team" style="--c:#9A4541"><b>Pipeline development and change</b><span>Writing and reviewing code, testing and releasing new pipeline versions, and verifying changes before use.</span><span class="cs-docs">BIO-SOP-004, BIO-SOP-005, BIO-SOP-006</span></div>
-  <div class="cs-team" style="--c:#2E8A5B"><b>Reference resources and data</b><span>Updating reference genomes, resistance catalogues and lineage schemes, and keeping data for its retention period.</span><span class="cs-docs">EX-BIO-SOP-007, BIO-SOP-008</span></div>
-  <div class="cs-team" style="--c:#C25A16"><b>Systems and duty tasks</b><span>Monitoring the compute cluster and pipeline status, handling failures and dealing with nonconforming work.</span><span class="cs-docs">BIO-SOP-010, QMS-SOP-004</span></div>
+  <div class="cs-team"><b>Routine analysis</b><span>Receiving sequence data, running the pipeline, checking results QC and releasing runs to the clinical scientists. Restarting failed runs.</span><span class="cs-docs">EX-BIO-SOP-001, EX-BIO-SOP-002, EX-BIO-WI-001</span></div>
+  <div class="cs-team"><b>Pipeline development and change</b><span>Writing and reviewing code, testing and releasing new pipeline versions, and verifying changes before use.</span><span class="cs-docs">BIO-SOP-004, BIO-SOP-005, BIO-SOP-006</span></div>
+  <div class="cs-team"><b>Reference resources and data</b><span>Updating reference genomes, resistance catalogues and lineage schemes, and keeping data for its retention period.</span><span class="cs-docs">EX-BIO-SOP-007, BIO-SOP-008</span></div>
+  <div class="cs-team"><b>Systems and duty tasks</b><span>Monitoring the compute cluster and pipeline status, handling failures and dealing with nonconforming work.</span><span class="cs-docs">BIO-SOP-010, QMS-SOP-004</span></div>
 </div>
 ```
 
@@ -90,8 +90,8 @@ The other Exemplar sequencing SOPs, and the service's sample journey, are descri
 ```{raw} html
 <style>
 .in-steps { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0 16px; }
-.rst-content a.in-step, a.in-step { display:block; border:1px solid #E1E4E8; border-top:4px solid var(--c); border-radius:8px; padding:10px 14px; background:#fff; color:inherit !important; text-decoration:none !important; transition:transform .15s, box-shadow .15s; }
-a.in-step:hover { transform:translateY(-2px); box-shadow:0 6px 14px rgba(0,0,0,.1); }
+.rst-content a.in-step, a.in-step { display:block; border:1px solid #E1E4E8; border-radius:8px; padding:10px 14px; background:#fff; color:inherit !important; text-decoration:none !important; }
+a.in-step:hover { border-color:#C9B7B5; }
 .in-step b { display:block; color:#14171C; margin-bottom:2px; }
 .in-step span { color:#404040; font-size:95%; }
 .cs-intro { background:#F5F3F2; border-radius:12px; padding:20px 24px; margin:8px 0 20px; }
@@ -99,8 +99,8 @@ a.in-step:hover { transform:translateY(-2px); box-shadow:0 6px 14px rgba(0,0,0,.
 .cs-intro p { margin:0 0 10px !important; }
 .cs-note { color:#555D6A; font-style:italic; font-size:95%; margin:0 !important; }
 .cs-teams { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0 16px; }
-.cs-team { border:1px solid #E1E4E8; border-top:4px solid var(--c); border-radius:8px; padding:10px 14px; background:#fff; }
-.cs-team b { display:block; color:var(--c); margin-bottom:2px; }
+.cs-team { border:1px solid #E1E4E8; border-radius:8px; padding:10px 14px; background:#fff; }
+.cs-team b { display:block; color:#14171C; margin-bottom:2px; }
 .cs-team span { display:block; color:#404040; font-size:95%; }
 .cs-team span.cs-docs { margin-top:6px; font:600 12px SFMono-Regular, Menlo, Consolas, monospace; color:#6B7280; }
 .rst-content a.in-dl, a.in-dl { display:flex; gap:12px; align-items:center; border:1px solid #E3DCDB; background:#F5F3F2; border-radius:10px; padding:10px 14px; margin:6px 0 18px; color:inherit !important; text-decoration:none !important; }

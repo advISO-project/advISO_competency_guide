@@ -20,21 +20,21 @@ Although the standards differ in scope, they share three core competency require
 
 ```{raw} html
 <div class="g-req">
-  <div class="g-req-h"><span class="g-n" style="background:#9A4541;color:#fff;display:inline-flex;width:26px;height:26px;border-radius:50%;align-items:center;justify-content:center">1</span>Personnel must be competent for the tasks they perform</div>
+  <div class="g-req-h"><span class="g-n">1</span>Personnel must be competent for the tasks they perform</div>
   <div class="g-req-b">
     <div><small>What an assessor looks for</small>A defined set of competencies for each role or procedure, and evidence that each person meets them before working unsupervised. Staff only carry out work they have been trained, assessed and authorised for.</div>
     <div><small>Where this guide helps</small><a href="5_bioinformatics_skills_framework.html">The skills framework</a> defines the competencies, and <a href="7_mapping_competencies_to_sops.html">SOP competency mapping</a> links them to each procedure.</div>
   </div>
 </div>
 <div class="g-req">
-  <div class="g-req-h"><span class="g-n" style="background:#9A4541;color:#fff;display:inline-flex;width:26px;height:26px;border-radius:50%;align-items:center;justify-content:center">2</span>Competency must be assessed and documented</div>
+  <div class="g-req-h"><span class="g-n">2</span>Competency must be assessed and documented</div>
   <div class="g-req-b">
     <div><small>What an assessor looks for</small>Clear, traceable records of how competence was achieved and shown: training records, assessment outcomes, who assessed it and when, and authorisation status. These must be available for review during accreditation activities.</div>
     <div><small>Where this guide helps</small><a href="6_assessing_bioinformatics_competency.html">Portfolio assessment</a> describes the evidence and its review, with a spreadsheet template for the records.</div>
   </div>
 </div>
 <div class="g-req">
-  <div class="g-req-h"><span class="g-n" style="background:#9A4541;color:#fff;display:inline-flex;width:26px;height:26px;border-radius:50%;align-items:center;justify-content:center">3</span>Competency must be maintained over time</div>
+  <div class="g-req-h"><span class="g-n">3</span>Competency must be maintained over time</div>
   <div class="g-req-b">
     <div><small>What an assessor looks for</small>Competence is not static. Staff receive ongoing training, reassessment and support so their skills stay current, including after changes to methods or procedures.</div>
     <div><small>Where this guide helps</small><a href="6_assessing_bioinformatics_competency.html#ongoing-assessment">Ongoing assessment</a> covers reassessment, and <a href="8_training_development.html">training and development</a> covers planning it.</div>
